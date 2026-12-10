@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <circle cx="40" cy="40" r="36" fill="#163E7A"/>
+  <!-- Puntos superiores estilo IQNet -->
+  <circle cx="28" cy="20" r="1.5" fill="#FFFFFF"/>
+  <circle cx="34" cy="18" r="1.5" fill="#FFFFFF"/>
+  <circle cx="40" cy="17" r="1.5" fill="#FFFFFF"/>
+  <circle cx="46" cy="18" r="1.5" fill="#FFFFFF"/>
+  <circle cx="52" cy="20" r="1.5" fill="#FFFFFF"/>
+  <circle cx="24" cy="25" r="1.5" fill="#FFFFFF"/>
+  <circle cx="32" cy="23" r="1.5" fill="#FFFFFF"/>
+  <circle cx="40" cy="22" r="1.5" fill="#FFFFFF"/>
+  <circle cx="48" cy="23" r="1.5" fill="#FFFFFF"/>
+  <circle cx="56" cy="25" r="1.5" fill="#FFFFFF"/>
+  <text x="40" y="44" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" letter-spacing="0.5">IQNET</text>
+  <text x="40" y="56" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#FFFFFF">RECOGNIZED</text>
+  <text x="40" y="64" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="6.5" fill="#FFFFFF">CERTIFICATION</text>
+</svg>

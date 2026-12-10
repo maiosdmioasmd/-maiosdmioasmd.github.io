@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" width="260" height="200">
+  <rect width="260" height="200" rx="14" fill="#F3EEFA"/>
+  <!-- Esferas navideñas colgantes -->
+  <line x1="88" y1="0" x2="88" y2="68" stroke="#592C82" stroke-width="2.5"/>
+  <circle cx="88" cy="96" r="28" fill="#186BF2"/>
+  <path d="M62 96 Q88 108 114 96" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.65"/>
+  <rect x="81" y="64" width="14" height="8" rx="2" fill="#FFD166"/>
+
+  <line x1="170" y1="0" x2="170" y2="86" stroke="#592C82" stroke-width="2.5"/>
+  <circle cx="170" cy="118" r="32" fill="#F2545B"/>
+  <path d="M140 118 Q170 132 200 118" fill="none" stroke="#FFD166" stroke-width="3.5"/>
+  <rect x="163" y="82" width="14" height="8" rx="2" fill="#FFD166"/>
+
+  <!-- Estrellitas -->
+  <circle cx="48" cy="145" r="4" fill="#FFD166"/>
+  <circle cx="218" cy="48" r="4.5" fill="#186BF2" opacity="0.5"/>
+  <circle cx="130" cy="42" r="3" fill="#592C82" opacity="0.4"/>
+</svg>

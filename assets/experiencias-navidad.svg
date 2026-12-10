@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 240" width="540" height="240">
+  <defs>
+    <linearGradient id="gradExp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EAF1FF"/>
+      <stop offset="100%" stop-color="#F1ECF7"/>
+    </linearGradient>
+  </defs>
+  <rect width="540" height="240" rx="14" fill="url(#gradExp)"/>
+  <circle cx="150" cy="120" r="65" fill="#186BF2" opacity="0.1"/>
+  <circle cx="390" cy="120" r="65" fill="#592C82" opacity="0.1"/>
+  <rect x="175" y="48" width="190" height="144" rx="14" fill="#FFFFFF" stroke="#592C82" stroke-width="2.5"/>
+  <rect x="175" y="48" width="190" height="36" rx="14" fill="#186BF2"/>
+  <text x="270" y="71" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">DICIEMBRE 2026</text>
+  <text x="270" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="900" fill="#F2545B">21</text>
+  <text x="270" y="164" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#592C82">Lunes de entrega</text>
+  <text x="95" y="114" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#592C82">NAVIDAD</text>
+  <text x="95" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#555555">Tiempo de compartir</text>
+  <text x="445" y="114" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#186BF2">EQUIPO MALOKA</text>
+  <text x="445" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#555555">Reconocimiento 2026</text>
+</svg>
