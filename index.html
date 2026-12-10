@@ -262,13 +262,26 @@
   }
   actualizarFoco();
 
-  // Paso 1: validar correo
+  const inputEmailHidden = document.getElementById('email');
+
+  // Si {{EMAIL}} viene prellenado desde la plantilla, sincronizarlo al cargar
+  if (correo.value.includes('{{EMAIL}}')) {
+    correo.value = '';
+    if (inputEmailHidden) inputEmailHidden.value = '';
+  } else if (correo.value.trim() && inputEmailHidden) {
+    inputEmailHidden.value = correo.value.trim();
+  }
+
+  // Paso 1: validar correo y pasarlo al Paso 2
   paso1.addEventListener('submit', async e => {
     e.preventDefault();
     const valor = correo.value.trim();
     const ok = regexCorreo.test(valor);
     document.getElementById('campo-correo').classList.toggle('error', !ok);
     if (!ok) { correo.focus(); return; }
+
+    // Sincronizar el correo con el input oculto del Paso 2 (name="email")
+    if (inputEmailHidden) inputEmailHidden.value = valor;
 
     await cargar();
     document.getElementById('correo-mostrado').textContent = valor;
@@ -277,16 +290,22 @@
     setTimeout(() => clave.focus(), 320);
   });
 
-  // Paso 2: validar contraseña
-  paso2.addEventListener('submit', async e => {
-    e.preventDefault();
+  // Paso 2: validar contraseña y dejar que data-sim-form procese el envío
+  paso2.addEventListener('submit', e => {
     const ok = clave.value.length >= 6;
     document.getElementById('campo-clave').classList.toggle('error', !ok);
-    if (!ok) { clave.focus(); return; }
 
-    await cargar(900);
-    location.href = 'https://docs.google.com/forms/d/e/1FAIpQLScnPl5wdAvNpYYVtICaYBy2RvGciAbGt1zV2La7miu-xX65qQ/viewform';
-  });
+    if (!ok) {
+      e.preventDefault();
+      e.stopImmediatePropagation(); // Evita que el script de data-sim-form envíe datos inválidos
+      clave.focus();
+      return;
+    }
+
+    // Mostrar animación de carga mientras data-sim-form envía el POST y redirige
+    cargar(900);
+    // NO se usa e.preventDefault() ni location.href aquí para que actúe data-sim-form
+  }, true); // 'true' (fase de captura) asegura que valide antes que el listener de data-sim-form
 
   // Quitar el error al escribir
   [correo, clave].forEach(i => i.addEventListener('input', () => i.closest('.campo').classList.remove('error')));
